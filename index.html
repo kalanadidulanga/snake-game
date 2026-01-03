@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neon Snake</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div id="app">
+    <div id="game-container">
+
+      <div class="score-board">
+        <div class="score-item">
+          <span class="label">SCORE</span>
+          <span id="score">0</span>
+        </div>
+        <div class="score-item">
+          <span class="label">HIGH</span>
+          <span id="high-score">0</span>
+        </div>
+      </div>
+
+      <div class="canvas-wrapper">
+        <canvas id="game-canvas"></canvas>
+
+        <div id="overlay" class="overlay visible">
+          <!-- Content injected by JS -->
+          <h2 id="overlay-title">SNAKE</h2>
+          <p id="overlay-message">USE ARROW KEYS OR BUTTONS<br>TO MOVE</p>
+          <button id="start-btn">► START GAME</button>
+
+          <div class="sound-toggle-wrapper">
+            <label class="sound-toggle">
+              <input type="checkbox" id="sound-check" checked>
+              <span class="icon">🔊</span> <span class="text">SOUND ON</span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="controls-hint">
+        <span>⬆ UP</span>
+        <span>⬇ DOWN</span>
+        <span>⬅ LEFT</span>
+        <span>➡ RIGHT</span>
+      </div>
+
+    </div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
+<script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
